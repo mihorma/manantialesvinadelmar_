@@ -1,84 +1,56 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" href="img/logo.jpg">
-<title>Manantiales Viña del Mar</title>
-<meta name="claude:search" content="Página de la Iglesia Manantiales Viña del Mar con horario de reunión, dirección, grupo de jóvenes y contacto. Diseño en tonos azul agua con espacios para logo y fotos.">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--bg:#f3f8fa;--ink:#0b2a3b;--card:#fff;--deep:#076b85;--on:#f2fbff;--accent:#0a7c99;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#071b27;--ink:#e4f3f8;--card:#0e2a3a;--deep:#03121c;--accent:#58c6de}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#071b27;--ink:#e4f3f8;--card:#0e2a3a;--deep:#03121c;--accent:#58c6de}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Sora,system-ui,sans-serif}
-.w{max-width:1000px;margin:auto;padding:0 20px}
-nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
-nav a{color:inherit;text-decoration:none;margin-right:14px}
-header{background:var(--deep);color:var(--on);padding:88px 0 0}
-h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.05;margin:0 0 16px;font-weight:800}
-h2{font-size:1.8rem;margin:0 0 16px}
-.btn{display:inline-block;background:var(--on);color:#063b57;padding:12px 22px;border-radius:40px;text-decoration:none;font-weight:600;margin:8px 8px 0 0}
-svg.ola{display:block;width:100%;height:80px;fill:var(--bg);margin-top:56px}
-section{padding:56px 0}
-.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.c{background:var(--card);border-top:3px solid var(--accent);padding:22px}
-.c h3{margin:0 0 6px}a{color:var(--accent)}
-.foto{width:100%;aspect-ratio:4/5;object-fit:cover}
-footer{background:var(--deep);color:var(--on);padding:36px 0}footer a{color:var(--on)}
-html{scroll-behavior:smooth}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);max-width:none}
-header h1,header p,header .btn{animation:sube .9s ease both}header p{animation-delay:.2s}header .btn{animation-delay:.4s;transition:transform .25s}
-@keyframes sube{from{opacity:0;transform:translateY(30px)}}
-svg.ola{overflow:hidden}svg.ola path{animation:ola 7s linear infinite}
-@keyframes ola{to{transform:translateX(-600px)}}
-.btn:hover{transform:translateY(-4px)}.c,.foto{transition:transform .35s}.c:hover,.foto:hover{transform:translateY(-6px) scale(1.02)}
-.rv{opacity:0;transform:translateY(48px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-header,main section{position:sticky;background-color:var(--bg)}header{background-color:var(--deep);z-index:0}
-main{position:relative;z-index:1;max-width:none;padding:0}
-main section{min-height:65vh;padding:56px max(20px,calc(50% - 480px));border-radius:28px 28px 0 0;box-shadow:0 -12px 30px #0004}
-footer{position:relative;z-index:2}
-</style></head><body>
-<nav class="w"><strong style="display:flex;align-items:center;gap:10px"><img src="img/logo.jpg" alt="Logo Manantiales" width="44" height="44" style="border-radius:50%">Manantiales · Viña del Mar</strong><div><a href="#reuniones">Reuniones</a><a href="#galeria">Galería</a><a href="#visitanos">Visítanos</a></div></nav>
-<header><div class="w"><h1>Aguas que<br>dan vida</h1>
-<p>Iglesia Cristiana Manantiales Viña del Mar.<br>Ven a ser parte de nuestro tiempo con Dios.</p>
-<a class="btn" href="#visitanos">Cómo llegar</a><a class="btn" href="https://www.instagram.com/manantialesvinadelmar_/" target="_blank" rel="noopener">Ver Instagram</a></div>
-<svg class="ola" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 0 300 40T600 40T900 40T1200 40V80H0Z"/></svg></header>
-<main class="w">
-<section id="reuniones"><h2>Reuniones</h2><img src="img/afiche-domingo.jpg" alt="Culto de familia, domingo 11:00, presencial y online" style="display:block;width:100%;max-width:440px;margin:0 0 16px"><div class="g">
-<div class="c"><h3>Reunión general</h3><p>Domingos, 11:00 hrs.<br>Culto de familia, presencial y online.</p></div>
-<div class="c"><h3>MLSS Youth</h3><p>Nuestros jóvenes.<br><a href="https://www.instagram.com/mlssyouth_vinadelmar/" target="_blank" rel="noopener">@mlssyouth_vinadelmar</a></p></div>
-</div></section>
-<section id="galeria"><h2>Vida en comunidad</h2><div class="g">
-<img class="foto" src="img/foto-selfie.jpg" alt="Domingo de selfie en casa"><img class="foto" src="img/foto-abrazo.jpg" alt="Un abrazo durante una reunión"><img class="foto" src="img/foto-puerta.jpg" alt="Puerta de entrada en Calle Valparaíso">
-</div></section>
-<section id="visitanos"><h2>Visítanos</h2><div class="c"><h3>Calle Valparaíso 765, Viña del Mar</h3>
-<p>Teléfono: <a href="tel:+56942846057">+56 9 4284 6057</a></p>
-<a href="https://www.google.com/maps/search/?api=1&query=Valparaiso+765+Vi%C3%B1a+del+Mar" target="_blank" rel="noopener">Abrir en Google Maps</a></div></section>
-<section id="somos"><h2>Manantiales es</h2><div class="g">
-<div class="c"><h3>01</h3><p>una iglesia</p></div><div class="c"><h3>02</h3><p>una unción apostólica</p></div><div class="c"><h3>03</h3><p>un espíritu profético</p></div><div class="c"><h3>04</h3><p>un corazón pastoral</p></div>
-</div></section>
-<section id="adn"><h2>Nuestro ADN</h2><p>Tres pilares que definen cómo vivimos la fe</p><div class="g">
-<div class="c"><h3>01 Adoración</h3><p>Vivimos para honrar a Dios en todo, en el culto del domingo y en cada día de la semana.</p><p><em>“…para alabanza de la gloria de su gracia, con la cual nos hizo aceptos en el Amado.”</em><br>Efesios 1:6</p></div>
-<div class="c"><h3>02 Familia</h3><p>Grupo FE (Familiar de Expansión): somos comunidad. De casa en casa se vive el discipulado real.</p><p><em>“…hagamos bien a todos, y mayormente a los de la familia de la fe.”</em><br>Gálatas 6:10</p></div>
-<div class="c"><h3>03 Servicio</h3><p>Estamos llamados a ir. El Hijo del Hombre no vino para ser servido, sino para servir.</p><p><em>“…el que quiera hacerse grande entre vosotros será vuestro servidor.”</em><br>Mateo 20:26-28</p></div>
-</div></section>
-</main>
-<footer><div class="w">Iglesia Cristiana Manantiales Viña del Mar · <a href="https://www.facebook.com/manantialesvina/" target="_blank" rel="noopener">Facebook</a></div></footer>
-<script>
-document.querySelector('svg.ola path').setAttribute('d','M0 40Q150 0 300 40T600 40T900 40T1200 40T1500 40T1800 40V80H0Z');
-const nav=document.querySelector('nav'),capas=[...document.querySelectorAll('header,main section')];
-function apilar(){capas.forEach(s=>s.style.top=Math.min(nav.offsetHeight,innerHeight-s.offsetHeight)+'px')}
-apilar();addEventListener('load',apilar);addEventListener('resize',apilar);
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();ir(a.getAttribute('href'))}));
-document.querySelector('header a[href="#visitanos"]').addEventListener('click',ev=>{ev.preventDefault();ir('#visitanos')});
-function ir(id){const t=document.querySelector(id);capas.forEach(s=>s.style.position='relative');capas.forEach(s=>s.style.top='0px');const y=t.getBoundingClientRect().top+scrollY-nav.offsetHeight;capas.forEach(s=>s.style.position='');apilar();scrollTo({top:y,behavior:'smooth'})}
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
-const grupos=[...document.querySelectorAll('main section')].map(s=>{const l=[];s.querySelectorAll('h2,h3,p').forEach(el=>{const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n=[];while(w.nextNode())n.push(w.currentNode);n.forEach(t=>{const f=document.createDocumentFragment();t.textContent.split(/(\s+)/).forEach(p=>{if(!p.trim()){f.append(p);return}const b=document.createElement('span');b.style.whiteSpace='nowrap';[...p].forEach(c=>{const i=document.createElement('span');i.textContent=c;i.style.cssText='opacity:0;transition:opacity .1s';b.append(i);l.push(i)});f.append(b)});t.replaceWith(f)})});return{s,l}});
-const letras=()=>grupos.forEach(g=>{g.meta=Math.max(0,Math.min(g.l.length,Math.ceil((innerHeight*.85-g.s.getBoundingClientRect().top)/(innerHeight*.65)*g.l.length)))});
-setInterval(()=>grupos.forEach(g=>{g.n=g.n||0;for(let k=0;k<6&&g.n!==g.meta;k++){if(g.n<g.meta)g.l[g.n++].style.opacity=1;else g.l[--g.n].style.opacity=0}}),8);
-addEventListener('scroll',letras,{passive:true});addEventListener('resize',letras);letras();apilar()}
-</script>
-<script>
-fetch('galeria.php').then(r=>r.json()).then(l=>{const g=document.querySelector('#galeria .g');l.forEach(n=>{const i=new Image();i.className='foto';i.alt='Foto de la comunidad';i.onload=()=>dispatchEvent(new Event('resize'));i.src='img/galeria/'+n;g.append(i)})}).catch(()=>{});
-</script>
-</body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b52">
+  <meta name="description" content="Iglesia Cristiana Manantiales Viña del Mar. Ven a ser parte de nuestro tiempo con Dios.">
+  <title>Manantiales Viña del Mar | Aguas que dan vida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><div class="container top-inner"><span>IGLESIA CRISTIANA · VIÑA DEL MAR</span><a href="https://www.instagram.com/manantialesvinadelmar_/" target="_blank" rel="noopener">Síguenos en Instagram ↗</a></div></div>
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Manantiales, inicio"><img src="https://mihorma.github.io/manantialesvinadelmar_/img/logo.jpg" alt="Logotipo de Manantiales"><span>MANANTIALES<small>VIÑA DEL MAR</small></span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
+      <nav class="nav-links" aria-label="Navegación principal"><a href="#nosotros">Nosotros</a><a href="#reuniones">Reuniones</a><a href="#comunidad">Comunidad</a><a href="#adn">Nuestro ADN</a><a class="nav-cta" href="#visitanos">Visítanos <span>↗</span></a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Comunidad de Manantiales Viña del Mar"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">BIENVENIDOS A CASA</p>
+        <h1>Aguas que<br><em>dan vida.</em></h1>
+        <p class="hero-copy">Somos Iglesia Cristiana Manantiales Viña del Mar.<br>Ven a ser parte de nuestro tiempo con Dios.</p>
+        <div class="hero-actions"><a class="button button-light" href="#reuniones">Conoce nuestras reuniones <span>→</span></a><a class="text-link light-link" href="#visitanos">Cómo llegar <span>↗</span></a></div>
+      </div>
+      <div class="hero-bottom"><span>FE · FAMILIA · SERVICIO</span><span>VIÑA DEL MAR, CHILE</span></div>
+    </section>
+
+    <section class="intro section-pad" id="nosotros"><div class="container intro-grid"><div><p class="eyebrow">UN LUGAR PARA CRECER</p><h2>Una casa donde<br>la fe <em>cobra vida.</em></h2></div><div class="intro-text"><p>Creemos en una iglesia que ama a Dios, que vive en familia y que sirve a su comunidad. Queremos caminar contigo y compartir lo que Dios está haciendo entre nosotros.</p><a class="under-link" href="#adn">Conoce lo que nos mueve <span>↗</span></a></div></div></section>
+
+    <section class="meetings section-pad" id="reuniones"><div class="container"><div class="section-heading"><div><p class="eyebrow">ENCUÉNTRANOS</p><h2>Nuestras <em>reuniones.</em></h2></div><p class="section-note">Hay un lugar para ti y tu familia.<br>Nos encantará recibirte.</p></div>
+      <div class="meeting-grid"><article class="meeting-feature"><img src="https://mihorma.github.io/manantialesvinadelmar_/img/afiche-domingo.jpg" alt="Invitación a la reunión general del domingo"><div class="feature-caption"><span>DOMINGOS · 11:00 HRS.</span><h3>Reunión general</h3><p>Culto de familia, presencial y online.</p></div></article>
+        <article class="meeting-card youth"><div class="number">02 / COMUNIDAD</div><div><p class="eyebrow light">JÓVENES</p><h3>MLSS<br><em>Youth.</em></h3><p>Un espacio para crecer, conectar y vivir la fe juntos.</p><a href="https://www.instagram.com/mlssyouth_vinadelmar/" target="_blank" rel="noopener" class="button button-outline">@mlssyouth_vinadelmar ↗</a></div><span class="circle-mark">M</span></article>
+      </div>
+    </div></section>
+
+    <section class="community section-pad" id="comunidad"><div class="container"><div class="section-heading"><div><p class="eyebrow">MÁS QUE UNA REUNIÓN</p><h2>Vida en <em>comunidad.</em></h2></div><p class="section-note">Compartimos la vida, construimos amistades y crecemos juntos.</p></div>
+      <div class="gallery"><figure class="gallery-large"><img src="https://mihorma.github.io/manantialesvinadelmar_/img/foto-selfie.jpg" alt="Domingo de selfie en casa"></figure><figure><img src="https://mihorma.github.io/manantialesvinadelmar_/img/foto-abrazo.jpg" alt="Un abrazo durante una reunión"></figure><figure><img src="https://mihorma.github.io/manantialesvinadelmar_/img/foto-puerta.jpg" alt="Entrada de Manantiales en Calle Valparaíso"></figure></div>
+    </div></section>
+
+    <section class="values section-pad" id="adn"><div class="container"><div class="values-head"><p class="eyebrow light">LO QUE NOS IDENTIFICA</p><h2>Nuestro <em>ADN.</em></h2><p>Tres pilares que definen cómo vivimos la fe.</p></div><div class="values-grid"><article><span>01</span><h3>Adoración</h3><p>Vivimos para honrar a Dios en todo, en el culto del domingo y en cada día de la semana.</p><small>EFESIOS 1:6</small></article><article><span>02</span><h3>Familia</h3><p>Grupo FE (Familiar de Expansión): somos comunidad. De casa en casa se vive el discipulado real.</p><small>GÁLATAS 6:10</small></article><article><span>03</span><h3>Servicio</h3><p>Estamos llamados a ir. El Hijo del Hombre no vino para ser servido, sino para servir.</p><small>MATEO 20:26–28</small></article></div></div></section>
+
+    <section class="visit section-pad" id="visitanos"><div class="container visit-grid"><div><p class="eyebrow">TE ESPERAMOS</p><h2>Ven a<br><em>visitarnos.</em></h2><p class="visit-copy">Será una alegría compartir contigo. Ven tal como eres; hay un lugar para ti.</p><a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Valparaiso+765+Vi%C3%B1a+del+Mar" target="_blank" rel="noopener">Cómo llegar <span>↗</span></a></div><div class="visit-details"><div class="detail"><span class="detail-label">DIRECCIÓN</span><strong>Calle Valparaíso 765</strong><p>Viña del Mar, Chile</p></div><div class="detail"><span class="detail-label">REUNIÓN GENERAL</span><strong>Domingos · 11:00 hrs.</strong><p>Presencial y online</p></div><div class="detail"><span class="detail-label">CONTÁCTANOS</span><strong><a href="tel:+56942846057">+56 9 4284 6057</a></strong><p><a href="https://www.instagram.com/manantialesvinadelmar_/" target="_blank" rel="noopener">Instagram ↗</a></p></div></div></div></section>
+  </main>
+  <footer><div class="container footer-main"><a class="brand footer-brand" href="#inicio"><img src="https://mihorma.github.io/manantialesvinadelmar_/img/logo.jpg" alt="Logotipo de Manantiales"><span>MANANTIALES<small>VIÑA DEL MAR</small></span></a><p>Aguas que dan vida.<br>Una casa para crecer en fe y familia.</p><div class="footer-social"><a href="https://www.instagram.com/manantialesvinadelmar_/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/manantialesvina/" target="_blank" rel="noopener">Facebook ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Iglesia Cristiana Manantiales Viña del Mar</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
