@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Administración | Manantiales</title>
+  <style>
+:root{--navy:#073b52;--navy2:#052e42;--teal:#0b7890;--aqua:#dceff0;--cream:#f5f4ef;--ink:#102e3a;--muted:#637780;--white:#fff;--line:#d9e1df}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 48px));margin:auto}.topline{background:var(--navy2);color:#c6d9de;font-size:10px;letter-spacing:.16em}.top-inner{display:flex;justify-content:space-between;padding:9px 0}.top-inner a:hover{color:#fff}.site-header{height:86px;background:rgba(245,244,239,.97);position:sticky;top:0;z-index:20;border-bottom:1px solid #e6e8e2}.nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;color:var(--navy);font:800 15px system-ui,sans-serif;letter-spacing:.12em;line-height:1.2}.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover}.brand small{display:block;font:600 9px system-ui,sans-serif;letter-spacing:.25em;margin-top:5px}.nav-links{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:600}.nav-links>a:not(.nav-cta){color:#52666d}.nav-links>a:hover{color:var(--teal)}.nav-cta{background:var(--navy);color:white;padding:13px 19px;border-radius:2px}.nav-cta span{margin-left:10px}.menu-toggle{display:none;background:none;border:0}.hero{height:min(760px,calc(100vh - 112px));min-height:590px;position:relative;background:var(--navy);color:white;overflow:hidden}.hero-image{position:absolute;inset:0;background:url('img/foto-abrazo.jpg') center 30%/cover;opacity:.55;transform:scale(1.02)}.hero-shade{position:absolute;inset:0;background:rgba(3,35,50,.62)}.hero-content{position:relative;z-index:1;text-align:center;padding-top:clamp(110px,20vh,200px)}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.23em;color:var(--teal);margin:0 0 20px}.eyebrow.light{color:#9dd5dc}.hero h1,.intro h2,.section-heading h2,.values h2,.visit h2{font:700 clamp(40px,6vw,76px)/1.02 system-ui,sans-serif;letter-spacing:-.04em;margin:0}.hero h1 em,.intro h2 em,.section-heading h2 em,.values h2 em,.visit h2 em,.meeting-card h3 em{font-family:Georgia,serif;font-weight:400}.hero-copy{font-size:17px;color:#d6e4e6;margin:26px 0 30px}.hero-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:20px}.button{display:inline-flex;align-items:center;gap:14px;padding:15px 20px;font-size:12px;font-weight:700;letter-spacing:.02em;transition:.2s}.button:hover{transform:translateY(-3px)}.button-light{background:white;color:var(--navy)}.button-dark{background:var(--navy);color:white}.ghost{border:1px solid #fff;color:#fff}.quick{background:var(--white);border-bottom:1px solid var(--line)}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:40px 0}.quick h2{font:700 19px system-ui,sans-serif;color:var(--navy);margin:0 0 10px}.quick a{display:block;padding:4px 0;color:var(--muted)}.quick a:hover{color:var(--teal);text-decoration:underline}.section-pad{padding:112px 0}.intro{background:var(--cream)}.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:10%;align-items:end}.intro h2,.section-heading h2,.visit h2{font-size:clamp(43px,5.5vw,68px)}.intro-text{max-width:450px;color:var(--muted);font-size:16px}.intro-text p{margin:0 0 25px}.under-link{font-size:12px;font-weight:700;color:var(--navy);border-bottom:1px solid #9eafb1;padding-bottom:9px}.band{background:var(--navy);color:#fff;text-align:center}.narrow{max-width:680px}.band h2,.listen h2{font:700 clamp(34px,4.5vw,52px)/1.1 system-ui,sans-serif;margin:0 0 20px}.meetings{background:#e8f0ed}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px}.section-heading h2{color:var(--navy)}.section-note{font-size:13px;color:var(--muted);margin:0 0 5px}.meeting-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:22px}.meeting-feature{position:relative;min-height:470px;overflow:hidden;background:#d7e1dd}.meeting-feature>img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}.meeting-feature:after{content:'';position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(3,30,42,.88))}.feature-caption{position:absolute;z-index:1;bottom:34px;left:38px;color:#fff}.feature-caption span,.number{font-size:9px;letter-spacing:.18em;font-weight:700}.feature-caption h3{font:700 34px system-ui,sans-serif;margin:7px 0}.feature-caption p{margin:0;font-size:13px;color:#e1eaeb}.meeting-card{min-height:470px;background:var(--navy);color:white;padding:32px;position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.number{color:#9cc5ce}.meeting-card h3{font:700 58px/.98 system-ui,sans-serif;letter-spacing:-.04em;margin:0 0 18px}.meeting-card>div:nth-child(2)>p:not(.eyebrow){max-width:280px;color:#c6d8dd;font-size:14px}.button-outline{border:1px solid #6f9aa7;color:white;margin-top:14px;padding:12px 15px;gap:8px}.circle-mark{position:absolute;right:-45px;bottom:-105px;border:1px solid #ffffff25;border-radius:50%;width:270px;height:270px;display:grid;place-items:center;color:#ffffff12;font:800 170px system-ui,sans-serif}.community{background:var(--cream)}.gallery{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:18px;height:auto;grid-auto-rows:390px}.gallery figure{margin:0;overflow:hidden;background:#dce4df}.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s;cursor:zoom-in}.gallery figure:hover img{transform:scale(1.05)}.gallery-large img{object-position:center}.values{background:var(--navy2);color:white;position:relative;overflow:hidden}.values:after{content:'M';position:absolute;right:2%;top:-140px;color:#ffffff07;font:800 600px system-ui,sans-serif;pointer-events:none}.values-head{position:relative;z-index:1}.values h2{font-size:clamp(50px,6vw,76px)}.values-head>p:last-child{color:#b8cdd1;font-size:14px;margin-top:18px}.values-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:68px}.values-grid article{border-top:1px solid #55727d;padding-top:22px}.values-grid article>span{font:600 12px system-ui,sans-serif;color:#8fc7d0}.values-grid h3{font:700 25px system-ui,sans-serif;margin:25px 0 12px}.values-grid p{font-size:13px;color:#c1d1d4;max-width:290px;min-height:65px}.values-grid small{font-size:9px;letter-spacing:.18em;color:#8fc7d0}.listen{background:var(--aqua)}.listen h2{text-align:center;color:var(--navy)}.listen-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}.listen article{background:#fff;padding:26px}.listen h3{margin:0 0 8px;color:var(--navy);font-family:system-ui,sans-serif}.listen p{font-size:14px;color:var(--muted);margin:0 0 16px}.visit{background:#e5efed}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:15%;align-items:center}.visit h2{color:var(--navy)}.visit-copy{max-width:370px;color:var(--muted);font-size:14px;margin:24px 0}.visit-details{border-top:1px solid #c5d4d1}.detail{padding:22px 0;border-bottom:1px solid #c5d4d1}.detail-label{display:block;font-size:9px;letter-spacing:.18em;color:var(--teal);font-weight:700;margin-bottom:7px}.detail strong{font:700 17px system-ui,sans-serif;color:var(--navy)}.detail p{font-size:12px;color:var(--muted);margin:3px 0 0}.detail a:hover{text-decoration:underline}footer{background:#032b3e;color:#d1e0e2;padding:48px 0 20px}.footer-main{display:flex;align-items:center;justify-content:space-between;padding-bottom:38px}.footer-brand{color:white}.footer-brand img{width:52px;height:52px}.footer-main>p{font-size:12px;color:#a9c1c6}.footer-social{display:flex;gap:22px;font-size:12px}.footer-social a:hover,.footer-bottom a:hover{color:white}.footer-bottom{border-top:1px solid #315361;padding-top:17px;display:flex;justify-content:space-between;font-size:10px;color:#91aeb5}.menu-toggle i{display:block;width:24px;height:2px;background:var(--navy);margin:5px}.visor{width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:56px 12px 16px;border:0;background:rgba(3,30,42,.97);color:#fff}.visor[open]{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;grid-template-rows:minmax(0,1fr) auto;gap:14px 8px;align-items:center}.v-foto{width:100%;height:100%;min-height:0;object-fit:contain}.visor button{background:none;border:0;color:#fff;cursor:pointer}.v-ant,.v-sig{font-size:44px}.visor .v-cerrar{position:absolute;top:8px;right:14px;font-size:34px}.v-minis{grid-column:1/-1;display:flex;justify-content:safe center;gap:8px;overflow-x:auto}.visor .v-minis button{flex:none;width:64px;height:64px;padding:0;opacity:.5;border:2px solid transparent}.visor .v-minis button[aria-current="true"]{opacity:1;border-color:#9dd5dc}.v-minis img{width:100%;height:100%;object-fit:cover}@media(max-width:1000px){.nav-links{gap:18px}.quick-grid,.listen-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:800px){.container{width:min(100% - 36px,600px)}.top-inner{font-size:8px}.site-header{height:74px}.brand img{width:42px;height:42px}.menu-toggle{display:block;cursor:pointer}.nav-links{display:none;position:absolute;top:74px;left:0;right:0;background:var(--cream);padding:22px 24px 28px;flex-direction:column;align-items:stretch;gap:20px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{min-height:630px;height:calc(90vh - 74px)}.hero-image{background-position:58% center}.hero-content{padding-top:135px}.hero h1{font-size:clamp(46px,11vw,68px)}.hero-copy{font-size:14px}.section-pad{padding:78px 0}.intro-grid,.visit-grid{grid-template-columns:1fr;gap:28px}.intro h2,.section-heading h2,.visit h2{font-size:46px}.section-heading{align-items:flex-start;flex-direction:column;gap:15px}.meeting-grid{grid-template-columns:1fr}.meeting-feature,.meeting-card{min-height:410px}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.gallery-large{grid-column:span 2}.values-grid{grid-template-columns:1fr;gap:22px;margin-top:42px}.values-grid article{padding-top:16px}.values-grid h3{margin:12px 0 6px}.values-grid p{min-height:0}.visit-details{margin-top:18px}.footer-main{align-items:flex-start;flex-direction:column;gap:22px}.footer-main>p{margin:0}.footer-bottom{gap:15px;flex-wrap:wrap}}@media(max-width:520px){.listen-grid,.quick-grid{grid-template-columns:1fr}}
+    .admin-section { padding: 64px 0 112px; }
+    .caja-login { max-width: 460px; margin: 20px auto; background: var(--white); padding: 36px; border: 1px solid var(--line); }
+    .caja-admin { background: var(--white); padding: 30px; border: 1px solid var(--line); }
+    .caja-admin h3, .caja-login h3 { font: 700 22px system-ui,sans-serif; color: var(--navy); margin: 0 0 18px; letter-spacing: -.02em; }
+    .campo { margin-bottom: 16px; }
+    .campo label { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; margin-bottom: 7px; color: var(--navy); }
+    .campo input, .campo select { width: 100%; padding: 12px 14px; border: 1px solid var(--line); background: var(--cream); color: var(--ink); font: inherit; font-size: 14px; }
+    .campo input:focus, .campo select:focus { outline: 2px solid var(--teal); background: var(--white); }
+    .acciones { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 20px; }
+    .acciones button, .btn-accion { border: 0; cursor: pointer; font-family: inherit; }
+    .btn-sec { background: #e5efed; color: var(--navy); }
+    .btn-peligro { background: #b91c1c; color: #fff; }
+    .aviso { font-size: 13px; font-weight: 600; margin-top: 14px; color: var(--teal); min-height: 20px; }
+    .aviso.error { color: #b91c1c; }
+
+    /* Barra superior de sesión y pestañas */
+    .admin-tabs { display: flex; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 32px; align-items: center; justify-content: space-between; }
+    .tab-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .tab-btn { padding: 12px 20px; font-size: 13px; font-weight: 700; background: var(--white); color: var(--muted); border: 1px solid var(--line); cursor: pointer; transition: .2s; }
+    .tab-btn.active { background: var(--navy); color: var(--white); border-color: var(--navy); }
+    .sesion-info { display: flex; align-items: center; gap: 16px; font-size: 12px; color: var(--muted); }
+    .badge-timer { background: var(--aqua); color: var(--navy); padding: 6px 12px; font-weight: 700; letter-spacing: .05em; border-radius: 2px; }
+
+    /* Grid de administración */
+    .admin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 36px; }
+    .gallery figure { position: relative; }
+    .btn-quitar { position: absolute; top: 10px; right: 10px; background: rgba(185, 28, 28, .92); color: #fff; border: 0; padding: 8px 13px; font-size: 12px; font-weight: 700; cursor: pointer; border-radius: 2px; }
+    .btn-quitar:hover { background: #991b1b; }
+
+    /* Tabla de usuarios */
+    .tabla-wrap { overflow-x: auto; }
+    .tabla-usuarios { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .tabla-usuarios th { text-align: left; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); padding: 12px; border-bottom: 1px solid var(--line); }
+    .tabla-usuarios td { padding: 14px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    .btn-mini { padding: 7px 12px; font-size: 11px; font-weight: 700; border: 0; cursor: pointer; border-radius: 2px; margin-right: 6px; }
+    @media(max-width: 800px) { .admin-grid { grid-template-columns: 1fr; } }
+    .etiqueta-album { position: absolute; left: 10px; bottom: 10px; background: rgba(3,30,42,.85); color: #fff; padding: 5px 10px; font-size: 12px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="topline">
+    <div class="container top-inner">
+      <span>PANEL DE ADMINISTRACIÓN · MANANTIALES</span>
+      <span id="top-usuario">ACCESO RESTRINGIDO</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="img/logo.jpg" alt="Logotipo de Manantiales">
+        <div>MANANTIALES<small>VIÑA DEL MAR</small></div>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <i></i><i></i><i></i>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#comunidad">Ver galería en vivo</a>
+        <a href="#" id="nav-tab-galeria" hidden>Galería</a>
+        <a href="#" id="nav-tab-usuarios" hidden>Usuarios</a>
+        <a href="index.html" class="nav-cta">Volver al sitio <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-section">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">GESTIÓN INTERNA</p>
+          <h2>Administración <em>Manantiales.</em></h2>
+        </div>
+        <p class="section-note" id="subtitulo-estado">Inicia sesión para gestionar la galería y los usuarios.</p>
+      </div>
+
+      <!-- Formulario de Login -->
+      <form class="caja-login" id="form-login">
+        <h3>Iniciar sesión</h3>
+        <div class="campo">
+          <label for="login-usuario">Usuario</label>
+          <input type="text" id="login-usuario" autocomplete="username" required>
+        </div>
+        <div class="campo">
+          <label for="login-clave">Contraseña</label>
+          <input type="password" id="login-clave" autocomplete="current-password" required>
+        </div>
+        <div class="acciones">
+          <button type="submit" class="button button-dark">Entrar al panel</button>
+        </div>
+        <p class="aviso" id="msg-login"></p>
+      </form>
+
+      <!-- Panel Autenticado -->
+      <div id="panel-autenticado" hidden>
+        <div class="admin-tabs">
+          <div class="tab-btns">
+            <button type="button" class="tab-btn active" id="btn-tab-galeria">Galería de Fotos</button>
+            <button type="button" class="tab-btn" id="btn-tab-usuarios">Usuarios</button>
+            <button type="button" class="tab-btn" id="btn-tab-testimonios">Testimonios</button>
+          </div>
+          <div class="sesion-info">
+            <span class="badge-timer" id="reloj-sesion" title="La sesión se cierra tras 15 minutos de inactividad">Sesión: 15:00</span>
+            <button type="button" class="button btn-sec btn-accion" id="btn-salir" style="padding:10px 16px">Cerrar sesión</button>
+          </div>
+        </div>
+
+        <!-- VISTA 1: GALERÍA -->
+        <section id="vista-galeria">
+          <div class="admin-grid">
+            <div class="caja-admin">
+              <p class="eyebrow">IMÁGENES</p>
+              <h3>Agregar fotos a index.html</h3>
+              <div class="campo">
+                <label for="input-fotos">Seleccionar imágenes (JPG o PNG)</label>
+                <input type="file" id="input-fotos" accept="image/*" multiple>
+              </div>
+              <div class="campo">
+                <label for="input-album">Álbum (elige uno o escribe uno nuevo)</label>
+                <input type="text" id="input-album" list="lista-albumes" maxlength="40" placeholder="Ej: Retiro de jóvenes">
+                <datalist id="lista-albumes"></datalist>
+              </div>
+              <div class="campo">
+                <label for="input-desc">Descripción corta (opcional)</label>
+                <input type="text" id="input-desc" placeholder="Ej: Domingo de familia en casa">
+              </div>
+              <div class="acciones">
+                <button type="button" class="button button-dark" id="btn-agregar">Subir a la galería</button>
+                <button type="button" class="button btn-sec" id="btn-restaurar">Restaurar iniciales</button>
+              </div>
+              <p class="aviso" id="msg-fotos"></p>
+            </div>
+
+            <div class="caja-admin" style="display:flex;flex-direction:column;justify-content:space-between;background:var(--navy);color:var(--white)">
+              <div>
+                <p class="eyebrow light">VISTA PREVIA EN VIVO</p>
+                <h3 style="color:var(--white)">Fotos activas: <span id="contador-fotos">0</span></h3>
+                <p style="font-size:14px;color:#c6d8dd">Todas las fotos que agregues o quites aquí se reflejarán automáticamente en la sección <strong>Vida en comunidad</strong> de <code>index.html</code>.</p>
+              </div>
+              <div>
+                <a href="index.html#comunidad" class="button button-light">Ver resultado en index.html ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery" id="lista-fotos"></div>
+        </section>
+
+        <section id="vista-testimonios" hidden>
+          <div class="caja-admin">
+            <h3>Testimonios recibidos</h3>
+            <p class="aviso" id="msg-testimonios"></p>
+            <div id="lista-testimonios"></div>
+          </div>
+        </section>
+
+        <!-- VISTA 2: USUARIOS -->
+        <section id="vista-usuarios" hidden>
+          <div class="admin-grid">
+            <!-- Crear nuevo usuario -->
+            <form class="caja-admin" id="form-nuevo-usuario">
+              <p class="eyebrow">NUEVO ACCESO</p>
+              <h3>Agregar usuario</h3>
+              <div class="campo">
+                <label for="nuevo-user">Nombre de usuario</label>
+                <input type="text" id="nuevo-user" minlength="3" maxlength="25" placeholder="Ej: comunicaciones" required>
+              </div>
+              <div class="campo">
+                <label for="nuevo-pass">Contraseña inicial</label>
+                <input type="password" id="nuevo-pass" minlength="8" required>
+              </div>
+              <div class="campo">
+                <label for="nuevo-pass2">Confirmar contraseña</label>
+                <input type="password" id="nuevo-pass2" minlength="8" required>
+              </div>
+              <div class="acciones">
+                <button type="submit" class="button button-dark">Crear usuario</button>
+              </div>
+              <p class="aviso" id="msg-nuevo-user"></p>
+            </form>
+
+            <!-- Cambiar contraseña de cualquier usuario -->
+            <form class="caja-admin" id="form-cambiar-pass">
+              <p class="eyebrow">SEGURIDAD</p>
+              <h3>Cambiar contraseña de usuario</h3>
+              <div class="campo">
+                <label for="select-usuario-pass">Seleccionar usuario</label>
+                <select id="select-usuario-pass" required></select>
+              </div>
+              <div class="campo">
+                <label for="edit-pass">Nueva contraseña</label>
+                <input type="password" id="edit-pass" minlength="8" required>
+              </div>
+              <div class="campo">
+                <label for="edit-pass2">Confirmar nueva contraseña</label>
+                <input type="password" id="edit-pass2" minlength="8" required>
+              </div>
+              <div class="acciones">
+                <button type="submit" class="button button-dark">Guardar nueva contraseña</button>
+              </div>
+              <p class="aviso" id="msg-cambiar-pass"></p>
+            </form>
+          </div>
+
+          <!-- Listado de usuarios registrados -->
+          <div class="caja-admin">
+            <p class="eyebrow">CUENTAS ACTIVAS</p>
+            <h3>Usuarios registrados</h3>
+            <div class="tabla-wrap">
+              <table class="tabla-usuarios">
+                <thead>
+                  <tr>
+                    <th>Usuario</th>
+                    <th>Rol</th>
+                    <th>Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-usuarios"></tbody>
+              </table>
+            </div>
+            <p class="aviso" id="msg-lista-users"></p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <a href="index.html" class="brand footer-brand">
+          <img src="img/logo.jpg" alt="Logotipo de Manantiales">
+          <div>MANANTIALES<small>VIÑA DEL MAR</small></div>
+        </a>
+        <p>Aguas que dan vida. Administración de galería y usuarios.</p>
+        <div class="footer-social">
+          <a href="index.html">Ir a página principal ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Iglesia Cristiana Manantiales Viña del Mar</span>
+        <span>Sesión segura con cierre automático a los 15 minutos</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menú móvil y año
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Claves de almacenamiento
+    const KEY_FOTOS = 'manantiales_galeria_v2';
+    const TIEMPO_SESION_MS = 15 * 60 * 1000;
+    const MARCA_PESTANA = 'manantiales_pestana';
+
+    const FOTOS_INICIALES = [
+      { src: 'img/foto-selfie.jpg', alt: 'Domingo de selfie en casa' },
+      { src: 'img/foto-abrazo.jpg', alt: 'Un abrazo durante una reunión' },
+      { src: 'img/foto-puerta.jpg', alt: 'Entrada de Manantiales en Calle Valparaíso' }
+    ];
+
+    async function api(accion, datos = {}) {
+      const r = await fetch('api.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...datos, accion }) });
+      let res;
+      try { res = await r.json(); } catch (e) { throw new Error('El servidor no ejecutó api.php. Revisa que tenga PHP.'); }
+      if (!r.ok) {
+        if (r.status === 401 && accion !== 'ingresar' && usuarioActual) cerrarSesion(true);
+        throw new Error(res.error);
+      }
+      return res;
+    }
+
+    // Gestión de galería
+    function obtenerGaleria() {
+      const raw = localStorage.getItem(KEY_FOTOS);
+      if (raw === null) {
+        localStorage.setItem(KEY_FOTOS, JSON.stringify(FOTOS_INICIALES));
+        return [...FOTOS_INICIALES];
+      }
+      try {
+        return JSON.parse(raw);
+      } catch (e) {
+        return [...FOTOS_INICIALES];
+      }
+    }
+
+    const guardarGaleria = (lista) => localStorage.setItem(KEY_FOTOS, JSON.stringify(lista));
+
+    function mostrarAviso(id, texto, esError = false) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.className = esError ? 'aviso error' : 'aviso';
+      el.textContent = texto;
+    }
+
+    // Control de sesión de 15 minutos (el servidor también la vence)
+    let intervaloReloj = null;
+    let usuarioActual = null;
+    let expira = 0;
+    let ultimoAviso = 0;
+
+    function cerrarSesion(motivoExpirado = false) {
+      usuarioActual = null;
+      api('salir').catch(() => {});
+      clearInterval(intervaloReloj);
+      ['lista-testimonios', 'tbody-usuarios', 'select-usuario-pass', 'lista-fotos'].forEach(id => document.getElementById(id).innerHTML = '');
+      document.querySelectorAll('form').forEach(form => form.reset());
+      sessionStorage.removeItem(MARCA_PESTANA);
+      document.getElementById('panel-autenticado').hidden = true;
+      document.getElementById('nav-tab-galeria').hidden = true;
+      document.getElementById('nav-tab-usuarios').hidden = true;
+      document.getElementById('form-login').hidden = false;
+      document.getElementById('top-usuario').textContent = 'ACCESO RESTRINGIDO';
+      document.getElementById('subtitulo-estado').textContent = 'Inicia sesión para continuar.';
+      if (motivoExpirado) mostrarAviso('msg-login', 'Tu sesión expiró. Ingresa nuevamente.', true);
+    }
+
+    function iniciarRelojSesion() {
+      if (intervaloReloj) clearInterval(intervaloReloj);
+      expira = Date.now() + TIEMPO_SESION_MS;
+      const actualizar = () => {
+        const restante = expira - Date.now();
+        if (restante <= 0) return cerrarSesion(true);
+        const min = String(Math.floor(restante / 60000)).padStart(2, '0');
+        const seg = String(Math.floor((restante % 60000) / 1000)).padStart(2, '0');
+        document.getElementById('reloj-sesion').textContent = `Sesión: ${min}:${seg}`;
+      };
+      actualizar();
+      intervaloReloj = setInterval(actualizar, 1000);
+    }
+
+    function revisarVencimiento() {
+      if (usuarioActual && Date.now() >= expira) cerrarSesion(true);
+    }
+
+    ['click', 'keydown', 'mousemove', 'touchstart', 'scroll'].forEach(ev => {
+      document.addEventListener(ev, () => {
+        revisarVencimiento(); // primero se comprueba, después se renueva
+        if (!usuarioActual) return;
+        expira = Date.now() + TIEMPO_SESION_MS;
+        if (Date.now() - ultimoAviso > 30000) {
+          ultimoAviso = Date.now();
+          api('sesion').catch(() => {});
+        }
+      }, { capture: true, passive: true });
+    });
+
+    // Al volver a la pestaña o despertar el equipo
+    document.addEventListener('visibilitychange', revisarVencimiento);
+    window.addEventListener('pageshow', e => {
+      if (e.persisted && usuarioActual) api('sesion').catch(() => {});
+    });
+
+    // Navegación entre pestañas (Galería / Usuarios)
+    function cambiarVista(vista) {
+      ['galeria', 'usuarios', 'testimonios'].forEach(n => {
+        document.getElementById('vista-' + n).hidden = n !== vista;
+        document.getElementById('btn-tab-' + n).classList.toggle('active', n === vista);
+      });
+      if (vista === 'usuarios') renderizarUsuarios();
+      if (vista === 'testimonios') renderizarTestimonios();
+    }
+
+    const ETIQUETAS = { edad: 'Edad', telefono: 'Teléfono', correo: 'Correo', tiempo: 'Tiempo asistiendo', tipo: 'Tipo', relacion: 'Relación con la iglesia', inicio: 'Cómo comenzó', antes: 'Antes de la respuesta', momento: 'Momento especial', detalle: 'Detalle', testimonio: 'Testimonio', contacto: 'Se puede contactar', publicar: 'Se puede compartir' };
+
+    async function renderizarTestimonios() {
+      const caja = document.getElementById('lista-testimonios');
+      try {
+        const { testimonios } = await api('testimonios');
+        caja.innerHTML = '';
+        mostrarAviso('msg-testimonios', testimonios.length ? '' : 'Todavía no hay testimonios.');
+        testimonios.forEach(t => {
+          const d = document.createElement('details');
+          const s = document.createElement('summary');
+          s.textContent = `${new Date(t.fecha).toLocaleDateString('es-CL')}: ${t.nombre}`;
+          d.style.cssText = 'border-top:1px solid var(--line);padding:12px 0';
+          d.appendChild(s);
+          Object.entries(ETIQUETAS).forEach(([k, nombre]) => {
+            if (!t[k]) return;
+            const p = document.createElement('p');
+            p.style.whiteSpace = 'pre-wrap';
+            const b = document.createElement('strong');
+            b.textContent = nombre + ': ';
+            p.append(b, t[k]);
+            d.appendChild(p);
+          });
+          const borrar = document.createElement('button');
+          borrar.type = 'button';
+          borrar.className = 'btn-mini btn-peligro';
+          borrar.textContent = 'Eliminar';
+          borrar.onclick = async () => {
+            if (!confirm('¿Eliminar este testimonio? No se puede recuperar.')) return;
+            try { await api('borrar', { id: t.id }); renderizarTestimonios(); }
+            catch (e) { mostrarAviso('msg-testimonios', e.message, true); }
+          };
+          d.appendChild(borrar);
+          caja.appendChild(d);
+        });
+      } catch (e) {
+        mostrarAviso('msg-testimonios', e.message, true);
+      }
+    }
+    document.getElementById('btn-tab-testimonios').onclick = () => cambiarVista('testimonios');
+
+    document.getElementById('btn-tab-galeria').onclick = () => cambiarVista('galeria');
+    document.getElementById('btn-tab-usuarios').onclick = () => cambiarVista('usuarios');
+    document.getElementById('nav-tab-galeria').onclick = (e) => { e.preventDefault(); cambiarVista('galeria'); };
+    document.getElementById('nav-tab-usuarios').onclick = (e) => { e.preventDefault(); cambiarVista('usuarios'); };
+
+    // Renderizado de Galería
+    function renderizarFotos() {
+      const fotos = obtenerGaleria();
+      const listaEl = document.getElementById('lista-fotos');
+      document.getElementById('contador-fotos').textContent = fotos.length;
+      listaEl.innerHTML = '';
+      const datalist = document.getElementById('lista-albumes');
+      datalist.innerHTML = '';
+      new Set(fotos.map(x => x.album || 'Comunidad')).forEach(nombre => datalist.appendChild(new Option(nombre)));
+
+      if (!fotos.length) {
+        listaEl.innerHTML = '<p style="color:var(--muted)">La galería está vacía. Sube nuevas fotos arriba o restaura las iniciales.</p>';
+        return;
+      }
+
+      fotos.forEach((item, index) => {
+        const fig = document.createElement('figure');
+        if (index === 0) fig.className = 'gallery-large';
+        fig.innerHTML = `<img src="${item.src}" alt="${item.alt || 'Foto galería'}"><button type="button" class="btn-quitar">Quitar</button>`;
+        fig.querySelector('.btn-quitar').onclick = () => {
+          const actuales = obtenerGaleria();
+          actuales.splice(index, 1);
+          guardarGaleria(actuales);
+          renderizarFotos();
+          mostrarAviso('msg-fotos', 'Foto quitada de index.html.');
+        };
+        const etiqueta = document.createElement('span');
+        etiqueta.className = 'etiqueta-album';
+        etiqueta.textContent = item.album || 'Comunidad';
+        fig.appendChild(etiqueta);
+        listaEl.appendChild(fig);
+      });
+    }
+
+    // Renderizado de Usuarios
+    async function renderizarUsuarios() {
+      let usuarios;
+      try { ({ usuarios } = await api('usuarios')); }
+      catch (e) { return mostrarAviso('msg-lista-users', e.message, true); }
+      const tbody = document.getElementById('tbody-usuarios');
+      const select = document.getElementById('select-usuario-pass');
+      tbody.innerHTML = '';
+      select.innerHTML = '';
+      usuarios.forEach(u => {
+        select.appendChild(new Option(u));
+        const tr = document.createElement('tr');
+        tr.innerHTML = `<td><strong>${u}</strong> ${u === usuarioActual ? '(tú)' : ''}</td>
+          <td>${u === 'admin' ? 'Administrador Principal' : 'Administrador'}</td>
+          <td><button type="button" class="btn-mini btn-sec" data-cambiar>Cambiar clave</button>
+          ${u !== 'admin' && u !== usuarioActual ? '<button type="button" class="btn-mini btn-peligro" data-eliminar>Eliminar</button>' : ''}</td>`;
+        tr.querySelector('[data-cambiar]').onclick = () => {
+          select.value = u;
+          document.getElementById('edit-pass').focus();
+        };
+        const quitar = tr.querySelector('[data-eliminar]');
+        if (quitar) quitar.onclick = async () => {
+          if (!confirm(`¿Eliminar al usuario "${u}"?`)) return;
+          try {
+            await api('eliminar', { usuario: u });
+            await renderizarUsuarios();
+            mostrarAviso('msg-lista-users', `Usuario "${u}" eliminado.`);
+          } catch (e) { mostrarAviso('msg-lista-users', e.message, true); }
+        };
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Entrar al panel
+    function entrarPanel(usuario) {
+      usuarioActual = usuario;
+      ultimoAviso = Date.now();
+      sessionStorage.setItem(MARCA_PESTANA, '1');
+      cambiarVista('galeria');
+      document.getElementById('form-login').hidden = true;
+      document.getElementById('panel-autenticado').hidden = false;
+      document.getElementById('nav-tab-galeria').hidden = false;
+      document.getElementById('nav-tab-usuarios').hidden = false;
+      document.getElementById('top-usuario').textContent = `CONECTADO COMO: ${usuario.toUpperCase()}`;
+      document.getElementById('subtitulo-estado').textContent = `Bienvenido, ${usuario}. Administra la galería y las cuentas de acceso.`;
+      iniciarRelojSesion();
+      renderizarFotos();
+    }
+
+    document.getElementById('form-login').onsubmit = async (e) => {
+      e.preventDefault();
+      try {
+        const { usuario } = await api('ingresar', {
+          usuario: document.getElementById('login-usuario').value.trim(),
+          clave: document.getElementById('login-clave').value
+        });
+        e.target.reset();
+        mostrarAviso('msg-login', '');
+        entrarPanel(usuario);
+      } catch (err) { mostrarAviso('msg-login', err.message, true); }
+    };
+
+    document.getElementById('btn-salir').onclick = () => cerrarSesion(false);
+
+    // Recuperar la sesión al recargar
+    // Solo si es la misma pestaña; si se cerró y se abrió otra, se cierra la sesión
+    if (sessionStorage.getItem(MARCA_PESTANA)) {
+      api('sesion').then(r => entrarPanel(r.usuario)).catch(() => sessionStorage.removeItem(MARCA_PESTANA));
+    } else {
+      api('salir').catch(() => {});
+    }
+
+    // Agregar usuario y cambiar contraseña
+    function enviarFormulario(idForm, idMsg, accion, idUsuario, idClave, idRepetir, exito) {
+      document.getElementById(idForm).onsubmit = async (e) => {
+        e.preventDefault();
+        const usuario = document.getElementById(idUsuario).value.trim();
+        const clave = document.getElementById(idClave).value;
+        if (clave !== document.getElementById(idRepetir).value) return mostrarAviso(idMsg, 'Las contraseñas no coinciden.', true);
+        try {
+          await api(accion, { usuario, clave });
+          e.target.reset();
+          await renderizarUsuarios();
+          mostrarAviso(idMsg, exito);
+        } catch (err) { mostrarAviso(idMsg, err.message, true); }
+      };
+    }
+    enviarFormulario('form-nuevo-usuario', 'msg-nuevo-user', 'crear', 'nuevo-user', 'nuevo-pass', 'nuevo-pass2', 'Usuario creado.');
+    enviarFormulario('form-cambiar-pass', 'msg-cambiar-pass', 'clave', 'select-usuario-pass', 'edit-pass', 'edit-pass2', 'Contraseña actualizada.');
+
+    // Procesar y agregar fotos
+    const procesarImagen = (archivo, desc, album) => new Promise((resolve) => {
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          const max = 1000;
+          let w = img.width, h = img.height;
+          if (w > max || h > max) {
+            if (w > h) { h = Math.round(h * max / w); w = max; }
+            else { w = Math.round(w * max / h); h = max; }
+          }
+          canvas.width = w;
+          canvas.height = h;
+          canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+          resolve({
+            src: canvas.toDataURL('image/jpeg', 0.75),
+            alt: desc || 'Foto de la comunidad',
+            album
+          });
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(archivo);
+    });
+
+    document.getElementById('btn-agregar').onclick = async () => {
+      const archivos = [...document.getElementById('input-fotos').files];
+      const desc = document.getElementById('input-desc').value.trim();
+      // Reutiliza el álbum existente aunque cambien las mayúsculas
+      const escrito = document.getElementById('input-album').value.trim() || 'Comunidad';
+      const existente = obtenerGaleria().map(x => x.album || 'Comunidad')
+        .find(n => n.toLowerCase() === escrito.toLowerCase());
+      const album = existente || escrito;
+      if (!archivos.length) {
+        return mostrarAviso('msg-fotos', 'Selecciona al menos una imagen.', true);
+      }
+      try {
+        const nuevas = await Promise.all(archivos.map(a => procesarImagen(a, desc, album)));
+        guardarGaleria([...nuevas, ...obtenerGaleria()]);
+        document.getElementById('input-fotos').value = '';
+        document.getElementById('input-desc').value = '';
+        document.getElementById('input-album').value = '';
+        renderizarFotos();
+        mostrarAviso('msg-fotos', 'Fotos agregadas correctamente a index.html.');
+      } catch (err) {
+        mostrarAviso('msg-fotos', 'Memoria llena en el navegador. Quita algunas fotos antiguas.', true);
+      }
+    };
+
+    document.getElementById('btn-restaurar').onclick = () => {
+      if (!confirm('¿Restaurar las 3 fotos originales de Manantiales?')) return;
+      guardarGaleria([...FOTOS_INICIALES]);
+      renderizarFotos();
+      mostrarAviso('msg-fotos', 'Se restauraron las 3 fotos originales.');
+    };
+  </script>
+</body>
+</html>
